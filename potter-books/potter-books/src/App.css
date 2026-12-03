@@ -1,0 +1,102 @@
+:root {
+  --roxo: purple;
+  --roxo-claro: #f3ecfa;
+  --dourado: #d4a017;
+  --texto:black;
+  --borda: white;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: var(--texto);
+}
+
+.app {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+h1 {
+  text-align: center;
+  color: var(--roxo);
+  margin-bottom: 20px;
+}
+
+.btn-buscar {
+  display: block;
+  margin: 0 auto;
+  padding: 12px 28px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background-color: var(--roxo);
+  border: 2px solid var(--dourado);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-buscar:hover:not(:disabled) {
+  background-color: #52297f;
+}
+
+.btn-buscar:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.mensagens {
+  min-height: 40px;
+  margin: 15px 0;
+  text-align: center;
+}
+
+.carregando {
+  color: var(--roxo);
+  font-weight: bold;
+}
+
+.erro {
+  color: #b00020;
+  background-color: #fdecea;
+  border: 1px solid #f5b7b1;
+  border-radius: 6px;
+  padding: 10px;
+  display: inline-block;
+}
+
+.conteudo {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.area-lista,
+.area-detalhes {
+  background-color: white;
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.area-lista h2 {
+  margin-top: 0;
+  color: var(--roxo);
+}
+
+.vazio {
+  color: #777;
+}
+
+@media (max-width: 700px) {
+  .conteudo {
+    grid-template-columns: 1fr;
+  }
+}
